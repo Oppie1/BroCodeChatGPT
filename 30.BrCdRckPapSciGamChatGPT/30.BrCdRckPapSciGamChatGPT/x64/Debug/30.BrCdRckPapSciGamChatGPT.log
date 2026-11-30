@@ -1,0 +1,34 @@
+﻿  main.cpp
+C:\Users\atind\OneDrive\Desktop\1_AdamCode\1_BroCodeRepo\C++\WithNotes\BroCodeChatGPT\30.BrCdRckPapSciGamChatGPT\30.BrCdRckPapSciGamChatGPT\main.cpp(56,8): error C2143: syntax error: missing ';' before '<<'
+C:\Users\atind\OneDrive\Desktop\1_AdamCode\1_BroCodeRepo\C++\WithNotes\BroCodeChatGPT\30.BrCdRckPapSciGamChatGPT\30.BrCdRckPapSciGamChatGPT\main.cpp(56,3): error C4430: missing type specifier - int assumed. Note: C++ does not support default-int
+C:\Users\atind\OneDrive\Desktop\1_AdamCode\1_BroCodeRepo\C++\WithNotes\BroCodeChatGPT\30.BrCdRckPapSciGamChatGPT\30.BrCdRckPapSciGamChatGPT\main.cpp(56,8): error C2059: syntax error: '<<'
+C:\Users\atind\OneDrive\Desktop\1_AdamCode\1_BroCodeRepo\C++\WithNotes\BroCodeChatGPT\30.BrCdRckPapSciGamChatGPT\30.BrCdRckPapSciGamChatGPT\main.cpp(57,8): error C2143: syntax error: missing ';' before '<<'
+C:\Users\atind\OneDrive\Desktop\1_AdamCode\1_BroCodeRepo\C++\WithNotes\BroCodeChatGPT\30.BrCdRckPapSciGamChatGPT\30.BrCdRckPapSciGamChatGPT\main.cpp(57,3): error C4430: missing type specifier - int assumed. Note: C++ does not support default-int
+C:\Users\atind\OneDrive\Desktop\1_AdamCode\1_BroCodeRepo\C++\WithNotes\BroCodeChatGPT\30.BrCdRckPapSciGamChatGPT\30.BrCdRckPapSciGamChatGPT\main.cpp(57,3): error C2086: 'int cout': redefinition
+      C:\Users\atind\OneDrive\Desktop\1_AdamCode\1_BroCodeRepo\C++\WithNotes\BroCodeChatGPT\30.BrCdRckPapSciGamChatGPT\30.BrCdRckPapSciGamChatGPT\main.cpp(56,3):
+      see declaration of 'cout'
+  
+C:\Users\atind\OneDrive\Desktop\1_AdamCode\1_BroCodeRepo\C++\WithNotes\BroCodeChatGPT\30.BrCdRckPapSciGamChatGPT\30.BrCdRckPapSciGamChatGPT\main.cpp(57,8): error C2059: syntax error: '<<'
+C:\Users\atind\OneDrive\Desktop\1_AdamCode\1_BroCodeRepo\C++\WithNotes\BroCodeChatGPT\30.BrCdRckPapSciGamChatGPT\30.BrCdRckPapSciGamChatGPT\main.cpp(58,8): error C2143: syntax error: missing ';' before '<<'
+C:\Users\atind\OneDrive\Desktop\1_AdamCode\1_BroCodeRepo\C++\WithNotes\BroCodeChatGPT\30.BrCdRckPapSciGamChatGPT\30.BrCdRckPapSciGamChatGPT\main.cpp(58,3): error C4430: missing type specifier - int assumed. Note: C++ does not support default-int
+C:\Users\atind\OneDrive\Desktop\1_AdamCode\1_BroCodeRepo\C++\WithNotes\BroCodeChatGPT\30.BrCdRckPapSciGamChatGPT\30.BrCdRckPapSciGamChatGPT\main.cpp(58,3): error C2086: 'int cout': redefinition
+      C:\Users\atind\OneDrive\Desktop\1_AdamCode\1_BroCodeRepo\C++\WithNotes\BroCodeChatGPT\30.BrCdRckPapSciGamChatGPT\30.BrCdRckPapSciGamChatGPT\main.cpp(56,3):
+      see declaration of 'cout'
+  
+C:\Users\atind\OneDrive\Desktop\1_AdamCode\1_BroCodeRepo\C++\WithNotes\BroCodeChatGPT\30.BrCdRckPapSciGamChatGPT\30.BrCdRckPapSciGamChatGPT\main.cpp(58,8): error C2059: syntax error: '<<'
+C:\Users\atind\OneDrive\Desktop\1_AdamCode\1_BroCodeRepo\C++\WithNotes\BroCodeChatGPT\30.BrCdRckPapSciGamChatGPT\30.BrCdRckPapSciGamChatGPT\main.cpp(59,8): error C2143: syntax error: missing ';' before '<<'
+C:\Users\atind\OneDrive\Desktop\1_AdamCode\1_BroCodeRepo\C++\WithNotes\BroCodeChatGPT\30.BrCdRckPapSciGamChatGPT\30.BrCdRckPapSciGamChatGPT\main.cpp(59,3): error C4430: missing type specifier - int assumed. Note: C++ does not support default-int
+C:\Users\atind\OneDrive\Desktop\1_AdamCode\1_BroCodeRepo\C++\WithNotes\BroCodeChatGPT\30.BrCdRckPapSciGamChatGPT\30.BrCdRckPapSciGamChatGPT\main.cpp(59,3): error C2086: 'int cout': redefinition
+      C:\Users\atind\OneDrive\Desktop\1_AdamCode\1_BroCodeRepo\C++\WithNotes\BroCodeChatGPT\30.BrCdRckPapSciGamChatGPT\30.BrCdRckPapSciGamChatGPT\main.cpp(56,3):
+      see declaration of 'cout'
+  
+C:\Users\atind\OneDrive\Desktop\1_AdamCode\1_BroCodeRepo\C++\WithNotes\BroCodeChatGPT\30.BrCdRckPapSciGamChatGPT\30.BrCdRckPapSciGamChatGPT\main.cpp(59,8): error C2059: syntax error: '<<'
+C:\Users\atind\OneDrive\Desktop\1_AdamCode\1_BroCodeRepo\C++\WithNotes\BroCodeChatGPT\30.BrCdRckPapSciGamChatGPT\30.BrCdRckPapSciGamChatGPT\main.cpp(60,8): error C2143: syntax error: missing ';' before '<<'
+C:\Users\atind\OneDrive\Desktop\1_AdamCode\1_BroCodeRepo\C++\WithNotes\BroCodeChatGPT\30.BrCdRckPapSciGamChatGPT\30.BrCdRckPapSciGamChatGPT\main.cpp(60,3): error C4430: missing type specifier - int assumed. Note: C++ does not support default-int
+C:\Users\atind\OneDrive\Desktop\1_AdamCode\1_BroCodeRepo\C++\WithNotes\BroCodeChatGPT\30.BrCdRckPapSciGamChatGPT\30.BrCdRckPapSciGamChatGPT\main.cpp(60,3): error C2086: 'int cout': redefinition
+      C:\Users\atind\OneDrive\Desktop\1_AdamCode\1_BroCodeRepo\C++\WithNotes\BroCodeChatGPT\30.BrCdRckPapSciGamChatGPT\30.BrCdRckPapSciGamChatGPT\main.cpp(56,3):
+      see declaration of 'cout'
+  
+C:\Users\atind\OneDrive\Desktop\1_AdamCode\1_BroCodeRepo\C++\WithNotes\BroCodeChatGPT\30.BrCdRckPapSciGamChatGPT\30.BrCdRckPapSciGamChatGPT\main.cpp(60,8): error C2059: syntax error: '<<'
+C:\Users\atind\OneDrive\Desktop\1_AdamCode\1_BroCodeRepo\C++\WithNotes\BroCodeChatGPT\30.BrCdRckPapSciGamChatGPT\30.BrCdRckPapSciGamChatGPT\main.cpp(64,1): error C2059: syntax error: '}'
+C:\Users\atind\OneDrive\Desktop\1_AdamCode\1_BroCodeRepo\C++\WithNotes\BroCodeChatGPT\30.BrCdRckPapSciGamChatGPT\30.BrCdRckPapSciGamChatGPT\main.cpp(64,1): error C2143: syntax error: missing ';' before '}'
